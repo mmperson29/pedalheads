@@ -1,1 +1,4 @@
-# pedalheads
+# Introduction
+This is a project I created for Pedalheads, a bike camp with locations across North America. I was hired as an intern to do analysis of signup dates for sites across the Greater Seattle Area. I cleaned and analyzed data from information sent to me by the camp director, and then created ## graphs across ## camps for four years. My main takeaways are that on a site level, initial registration is dropping to much lower levels in the last two years, and registration goals frequently aren’t being reached. My recommendation to Pedalheads is to use this data to focus on intense early marketing in neighborhoods with new sites or sites that have had lower initial registrations than in previous years.
+# Methods
+I received the data as a CSV file, then loaded the file into VS Code using pandas. Then I used matplotlib to create the graphs.
